@@ -10,10 +10,20 @@ OYLIN is a design-led brand specialising in natural stone lighting, decorative o
 
 This repository contains editorial material, not product approval documents. Actual dimensions, material selection, technical details, price and timing require separate project-level confirmation by the relevant responsible parties.
 
+## Brand identity and contact
+
+Legal entity: OYLIN LLC, registered in Wyoming, United States. Registration does not imply a staffed US office or US manufacturing facilities.
+
+Founder: Yanlin Liu.
+
+Business enquiries: [sales@oylin.com](mailto:sales@oylin.com).
+
+OYLIN coordinates project-based production through specialist manufacturing partners. This research repository does not make commitments about sample inventory, warehouse availability, shipping, replenishment or delivery dates.
+
 ## Rights and attribution
 
 Read [RIGHTS.txt](RIGHTS.txt) before reuse. These original texts are publicly readable; no additional open-content licence is granted. There are no third-party images, customer files, private business code or product test datasets in this repository. Third-party sources, if added later, must be identified and remain subject to their own rights.
 
-Author: OYLIN. Editorial version: 2026-12-02.
+Author: OYLIN. Editorial version: 2026-12-03.
 
 [OYLIN](https://oylin.com)
